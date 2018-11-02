@@ -58,3 +58,6 @@ Many other features are currently under development, such as:
  </body>
 </html>
 WIKIDOC HTMLFOOT -->
+<!-- WIKIDOC COVER
+<div class='covertitle'><b>Example</b> Documentation<br><span class='generated'>generated from github wiki: ###_WIKIDOC_GENDATE_###</span></div>
+WIKIDOC COVER -->
