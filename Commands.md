@@ -1,3 +1,5 @@
+# Commands
+
 ## Overview
 Commands encapsulate almost every possible action a user can execute on the drawing app.  All commands are objects which can be represented by an array of some sort, which is used to transmit the command to the server and other clients in real-time. Every command has a unique identifier, which can be used to relate one command to another.  There are three types of commands, as follows:
 
