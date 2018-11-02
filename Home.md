@@ -16,3 +16,6 @@ Many other features are currently under development, such as:
 - More tools
 - Performance and bug fixes
 - Many other miscellaneous things.
+
+### Technologies Used
+This project is written in Python and JavaScript.  The primary library used in the development of this application was Flask, along with numerous helper Flask-Libraries for things such as connecting to a database (Flask-SQLAlchemy) or responding to requests in realtime (Flask-SocketIO).  On the JavaScript side of things, no libraries are essential to the core functionality of the whiteboard-- the entire system was built on top of the vanilla JavaScript Canvas by me.  There are some libraries which assist with the GUI, such as RaphaelJS for the colorwheel (see https://jweir.github.io/colorwheel/ ), and JQuery for interacting with the DOM in some places.
